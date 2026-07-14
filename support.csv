@@ -1,0 +1,16 @@
+CustomerID,OpenTickets,LastIssue
+101,3,Payment Failed
+102,0,None
+103,2,Login Problem
+104,1,Password Reset
+105,4,Invoice Error
+106,0,None
+107,2,Delivery Delay
+108,1,Account Locked
+109,0,None
+110,5,Refund Request
+111,1,Subscription Renewal
+112,3,Transaction Failed
+113,0,None
+114,2,Discount Not Applied
+115,1,API Integration Issue
